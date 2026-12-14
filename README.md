@@ -20,3 +20,29 @@ AI Engineer based in Abu Dhabi, UAE. I build machine-learning and Generative AI 
 Computer Science teacher for 4+ years in Egypt and the UAE. B.Ed. in Computer Science from Mansoura University, with UAE equivalency. Arabic (native) and English (professional).
 
 📍 Abu Dhabi, United Arab Emirates · [LinkedIn](https://www.linkedin.com/in/yousefels3ed/)
+
+
+## Certifications (2026)
+
+### Anthropic Claude Academy
+- Introduction to Evals
+- Claude Platform 101
+- Tool Use with the Messages API
+- Claude 101
+- Claude Code 101
+
+### OpenAI Academy
+- Scope AI Solutions
+
+### Google Skills
+- Prompt Design in Agent Platform
+- Introduction to Generative AI
+- Introduction to Large Language Models
+- Responsible AI
+
+### Kaggle Learn
+- [Intermediate Machine Learning](https://www.kaggle.com/learn/certification/yousefels3ed/intermediate-machine-learning)
+- [Feature Engineering](https://www.kaggle.com/learn/certification/yousefels3ed/feature-engineering)
+
+### Hugging Face
+- AI Agents Course Unit 1
