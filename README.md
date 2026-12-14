@@ -32,7 +32,7 @@ Computer Science teacher for 4+ years in Egypt and the UAE. B.Ed. in Computer Sc
 - Claude Code 101
 
 ### OpenAI Academy
-- Scope AI Solutions
+- Scope AI Solutions; Agents and Workflows
 
 ### Google Skills
 - Prompt Design in Agent Platform
