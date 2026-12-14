@@ -1,29 +1,22 @@
-#  I'm [yousefels3ed]
+# Hi, I'm Yousef Elsaed
 
-AI Developer with strong skills in building machine learning models, deep learning architectures, and data-driven solutions. Skilled in Python, data analysis, and creating end-to-end AI projects — from data preprocessing to model deployment. Experienced with neural networks, computer vision, and NLP, and comfortable working with Git, APIs, and cloud platforms.
-Certified by Google in Data Analytics, with hands-on expertise in cleaning, visualizing, and interpreting data to support intelligent decision-making. Passionate about solving real problems using AI techniques and delivering clean, optimized, and scalable code.
+AI Engineer based in Abu Dhabi, UAE. I build machine-learning and Generative AI applications with Python — from data analysis and prediction APIs to LLM, RAG and AI-agent projects.
 
----
+## What I work with
 
-## 🧰 Tech Stack:
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?logo=scikit-learn&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?logo=mysql&logoColor=white)
+- **Languages & ML:** Python, SQL, scikit-learn, PyTorch, TensorFlow, NLP
+- **Generative AI:** LLM APIs, prompt engineering, embeddings, RAG, AI agents, tool calling
+- **Building & shipping:** FastAPI, Docker, Git, Jupyter
 
----
+## Featured projects
 
-AI Specializations
-- Machine Learning  
-- Deep Learning  
-- Computer Vision  
-- NLP  
-- Data Analytics (Google Certified)
- 
- ---
- 
-## 📊 GitHub Stats:
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&theme=dark)
+- **[ScamHunter](https://github.com/yousefels3ed/scamhunter)** — AI honeypot demo posing as a scam victim; extracts fake links, phone numbers, bank accounts and crypto wallets into an evidence report.
+- **[Sales Forecast API](https://github.com/yousefels3ed/sales-api)** — FastAPI + Docker service using scikit-learn/XGBoost, with a `POST /predict` endpoint.
+- **[RAG Chatbot](https://github.com/yousefels3ed/rag-chatbot)** — Answers questions from your documents using chunking and retrieval.
+- **[AI Agent](https://github.com/yousefels3ed/ai-agent)** — Python/Gemini agent with document-search and calculator tools.
 
+## Background
+
+Computer Science teacher for 4+ years in Egypt and the UAE. B.Ed. in Computer Science from Mansoura University, with UAE equivalency. Arabic (native) and English (professional).
+
+📍 Abu Dhabi, United Arab Emirates · [LinkedIn](https://www.linkedin.com/in/yousefels3ed/)
