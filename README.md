@@ -26,6 +26,7 @@ Computer Science teacher for 4+ years in Egypt and the UAE. B.Ed. in Computer Sc
 
 ### Anthropic Claude Academy
 - Introduction to Evals
+- Introduction to Model Context Protocol
 - Claude Platform 101
 - Tool Use with the Messages API
 - Claude 101
