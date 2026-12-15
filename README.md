@@ -43,6 +43,11 @@ Computer Science teacher for 4+ years in Egypt and the UAE. B.Ed. in Computer Sc
 ### Kaggle Learn
 - [Intermediate Machine Learning](https://www.kaggle.com/learn/certification/yousefels3ed/intermediate-machine-learning)
 - [Feature Engineering](https://www.kaggle.com/learn/certification/yousefels3ed/feature-engineering)
+- [Time Series](https://www.kaggle.com/learn/certification/yousefels3ed/time-series)
+- [Machine Learning Explainability](https://www.kaggle.com/learn/certification/yousefels3ed/machine-learning-explainability)
+- [Intro to AI Ethics](https://www.kaggle.com/learn/certification/yousefels3ed/intro-to-ai-ethics)
+- [Pandas](https://www.kaggle.com/learn/certification/yousefels3ed/pandas)
+- [Intro to SQL](https://www.kaggle.com/learn/certification/yousefels3ed/intro-to-sql)
 
 ### Hugging Face
 - AI Agents Course Unit 1
