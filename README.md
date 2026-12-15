@@ -46,3 +46,4 @@ Computer Science teacher for 4+ years in Egypt and the UAE. B.Ed. in Computer Sc
 
 ### Hugging Face
 - AI Agents Course Unit 1
+- University of Helsinki: Elements of AI - Introduction to AI
